@@ -3,7 +3,27 @@ entries:
   codity-otlp:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-13T17:10:09.917385+05:30"
+    created: "2026-11-28T11:53:27.634739+05:30"
+    description: OpenTelemetry (OTLP) receiver for Codity One — accepts logs, metrics
+      and traces from your apps and forwards them to Codity One.
+    digest: f0b857b33c07f48e38f1aeea7bbb29db82789ef108e7509dd1bdac7433d26b10
+    home: https://codity.ai
+    keywords:
+    - opentelemetry
+    - otlp
+    - observability
+    - logs
+    - metrics
+    maintainers:
+    - name: Codity One Team
+    name: codity-otlp
+    type: application
+    urls:
+    - codity-otlp-0.3.0.tgz
+    version: 0.3.0
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-11-28T11:53:27.634157+05:30"
     description: OpenTelemetry (OTLP) receiver for Codity One — accepts logs, metrics
       and traces from your apps and forwards them to Codity One.
     digest: c4f0e96ab14754eed24d18b11670d35a45320d0bf3f86a96b3bdef964ce26e99
@@ -21,4 +41,4 @@ entries:
     urls:
     - codity-otlp-0.2.1.tgz
     version: 0.2.1
-generated: "2026-11-13T17:10:09.916068+05:30"
+generated: "2026-11-28T11:53:27.63353+05:30"
